@@ -2,7 +2,7 @@
  * Untrinsics - Header-only portable implementations of common Intel intrinsics
  * for cryptographic implementations.
  * https://github.com/jedisct1/untrinsics
- * (C) 2025 Frank Denis <j [at] pureftpd.org> - Public Domain.
+ * (C) 2025-2027 Frank Denis <j [at] pureftpd.org> - Public Domain.
  */
 
 #ifndef untrinsics_H
